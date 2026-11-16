@@ -1,1 +1,1 @@
-{"versionCode": 41, "versionName": "0.2.35", "apkUrl": "https://github.com/gd-chessman/VietPOS-Widget-Releases/releases/download/v0.2.35/VietPOS-Widget-release.apk", "releaseNotes": "Mở app / bấm vào widget luôn đồng bộ lại (sửa bỏ qua sync khi cache vừa chạm + hàng đợi syncInFlight)."}
+{"versionCode": 42, "versionName": "0.2.36", "apkUrl": "https://github.com/gd-chessman/VietPOS-Widget-Releases/releases/download/v0.2.36/VietPOS-Widget-release.apk", "releaseNotes": "Widget chi nhánh: đơn cuối 2 dòng (giá trị + giờ/phút). Cần API lastOrderAt/lastOrderAmount trên server."}
